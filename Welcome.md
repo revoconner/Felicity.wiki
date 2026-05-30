@@ -1,2 +1,0 @@
-- For help see [Help Documentation](https://github.com/revoconner/Facial-Recognition-Photo-Organiser/wiki/Help-Documentation)
-- For feedback and discussion go to [Discussions](https://github.com/revoconner/Facial-Recognition-Photo-Organiser/discussions/10)
