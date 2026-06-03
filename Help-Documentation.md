@@ -1,6 +1,10 @@
 
 
-# User Guide
+# User Guide 
+
+This document is updated with each release. 
+
+Current relevant version - `0.7.0 Beta` released on `9th October 2025`
 
 ## Table of content
 - [What Is This App?](#what-is-this-app)
