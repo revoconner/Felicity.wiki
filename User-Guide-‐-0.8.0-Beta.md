@@ -264,7 +264,7 @@ Single-click any thumbnail to open the large preview (also called the lightbox).
 
 Controls in the preview:
 
-<img width="2849" height="1552" alt="image" src="https://github.com/user-attachments/assets/0e5f6a70-cc06-4565-b2e0-d66aaba16951" />
+<img width="1800" alt="image" src="https://github.com/user-attachments/assets/0e5f6a70-cc06-4565-b2e0-d66aaba16951" />
 
 
 - **Left and right arrows** (on screen, or the Left/Right keys on your keyboard) - move to the previous or next photo.
