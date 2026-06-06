@@ -1,3 +1,5 @@
+<img width="1800" height="auto" alt="image" src="https://github.com/user-attachments/assets/be4d0859-b605-499e-a494-405cadda3ca8" />
+
 # User Guide
 
 This document is updated with each release.
@@ -327,7 +329,7 @@ Sometimes the app puts a photo with the wrong person, or you simply want to move
 2. Click **Remove/Transfer Tag**.
 3. A window titled **"Transfer Face To..."** opens.
 
-<!-- screenshot: the "Transfer Face To..." dialog -->
+<img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/49f6f442-df27-49b9-a09e-9b63a64f46e1" />
 
 The window lists **every person you have named** - whether they are currently hidden or not. (Unnamed people such as "Person 1" and the "Unmatched Faces" group never appear here, since you can only move a photo to a real, named person.) If the list is long, scroll down to find the right person.
 
