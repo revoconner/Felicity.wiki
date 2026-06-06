@@ -95,7 +95,7 @@ Click the **"Take me to settings"** button to add your photo folders.
 
 ### Adding Photo Folders
 
-<img width="500" alt="image" src="https://github.com/user-attachments/assets/64d3f864-f7d8-453b-a913-afa63015a662" />
+<img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/64d3f864-f7d8-453b-a913-afa63015a662" />
 
 1. Click the **Settings** button at the bottom-left of the window.
 2. In the list on the left of Settings, click **Folders to Scan**.
@@ -113,7 +113,7 @@ Supported photo types: JPG, JPEG, PNG, BMP, GIF, HEIC, and HEIF.
 
 The window has a few main areas: the **title bar** along the top, the **People list** on the left, the **Photo area** on the right, and the **Bottom bar** along the bottom.
 
-<img width="2858" alt="image" src="https://github.com/user-attachments/assets/b4f14bac-8116-4645-abf6-5efeac969787" />
+<img width="1800" height="auto" alt="image" src="https://github.com/user-attachments/assets/b4f14bac-8116-4645-abf6-5efeac969787" />
 
 ### The Title Bar (top of the window)
 
@@ -132,7 +132,7 @@ At the very top-right of the window there are three small buttons:
 
 At the top of the People list there are two small buttons:
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/4eb5e670-9fa4-481c-9108-b8967018924b" />
+<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/4eb5e670-9fa4-481c-9108-b8967018924b" />
 
 - **Sort people** (the lines icon) - click it to choose how the list is ordered: by name (A to Z or Z to A) or by number of photos (low to high or high to low).
 - **Jump to** (the grid-of-dots icon) - this appears when you are sorting by name. Click it to get an A-Z list, then click a letter to jump straight to names starting with that letter.
@@ -141,7 +141,7 @@ At the top of the People list there are two small buttons:
 
 When you click a person, their photos appear here as thumbnails. Along the top of this area you will find:
 
-<img width="2496" alt="image" src="https://github.com/user-attachments/assets/051cde27-0c53-4ea0-ae96-855b261c1bff" />
+<img width="1800" height="auto" alt="image" src="https://github.com/user-attachments/assets/051cde27-0c53-4ea0-ae96-855b261c1bff" />
 
 
 1. **The person's name** on the left.
@@ -150,9 +150,9 @@ When you click a person, their photos appear here as thumbnails. Along the top o
 4. **Size** slider - drag it left or right to make the thumbnails smaller or larger.
 5. **View mode** dropdown:
   - **Show entire photo** (default) - thumbnails show the whole picture.
-  - <img width="500" alt="image" src="https://github.com/user-attachments/assets/dd013101-f2b3-4474-89a1-76c55e4fc519" />
+  - <img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/dd013101-f2b3-4474-89a1-76c55e4fc519" />
   - **Zoom to tagged faces** - thumbnails zoom in to just this person's face. This is very handy for finding someone in group photos.
-  - <img width="500" alt="image" src="https://github.com/user-attachments/assets/32925d2b-be54-4f8b-9d20-8955f0bd5023" />
+  - <img width="500" height="auto" alt="image" src="https://github.com/user-attachments/assets/32925d2b-be54-4f8b-9d20-8955f0bd5023" />
 
 6. **Sort** dropdown - choose the order of the photos (see [Sorting Photos](#sorting-photos)).
 
@@ -162,7 +162,7 @@ To work with a single photo:
 - **Double-click** a photo to open it in your computer's normal image viewer.
 - **Right-click** a photo (or click its three-dot menu) for more options. The three dot menu appears only on hover.
 
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/ff84031e-ee9b-4db8-a897-c79ef97d6ff0" />
+<img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/ff84031e-ee9b-4db8-a897-c79ef97d6ff0" />
 
 
 ### The Bottom Bar
@@ -185,7 +185,7 @@ The bottom of the window is a single row with:
 
 ### Renaming a Person
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/11c20673-6dea-4da6-b7fe-c7b93bc22bae" />
+<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/11c20673-6dea-4da6-b7fe-c7b93bc22bae" />
 
 People start with placeholder names like "Person 1". Giving them real names makes everything easier, and the app remembers the name forever.
 
@@ -197,13 +197,13 @@ People start with placeholder names like "Person 1". Giving them real names make
 
 From now on, every photo of that person is tagged with that name - even after you change settings or add new photos later.
 
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/5611017d-4c24-4fb4-9dbd-5026a06699d4" />
+<img width="600" height="auto" alt="image" src="https://github.com/user-attachments/assets/5611017d-4c24-4fb4-9dbd-5026a06699d4" />
 
 If you type a name that already belongs to someone else, the app asks what you want to do: merge the two people, choose a different name, or go back. This is useful when the same person was accidentally split into two entries - giving them the same name merges them on the next recalibration.
 
 ### Setting a Cover or Thumbnail (Primary) Photo
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/e98e0862-d058-4b26-8cf9-89eb858ba90e" />
+<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/e98e0862-d058-4b26-8cf9-89eb858ba90e" />
 
 The first photo shown for a person is their "cover" photo (also called the primary photo). You can pick a better one:
 
@@ -222,7 +222,7 @@ Pinning keeps your favourite or most-used people at the top of the list, no matt
 
 A small pin icon appears on the right edge of that person's row, and they move to the top. To undo this, open the same menu and click **Unpin**.
 
-<img width="200" alt="image" src="https://github.com/user-attachments/assets/b544baa4-a0fb-4413-a7e9-11beed3b47cf" />
+<img width="200" height="auto" alt="image" src="https://github.com/user-attachments/assets/b544baa4-a0fb-4413-a7e9-11beed3b47cf" />
 
 If you pin several people, they all sit at the top together and stay in your chosen sort order among themselves.
 
@@ -234,7 +234,7 @@ You can act on more than one person at the same time, the same way you would sel
 - **Shift-click** a person to select everyone between your last click and this one.
 - A small bar appears showing how many people are selected, with a **Clear** button. Pressing **Esc** also clears the selection.
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/d96bdfc8-d2ba-4229-9612-13598af4554a" />
+<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/d96bdfc8-d2ba-4229-9612-13598af4554a" />
 
 
 While two or more people are selected, opening the menu (three dots or right-click) shows group actions:
@@ -264,7 +264,7 @@ Single-click any thumbnail to open the large preview (also called the lightbox).
 
 Controls in the preview:
 
-<img width="1800" alt="image" src="https://github.com/user-attachments/assets/0e5f6a70-cc06-4565-b2e0-d66aaba16951" />
+<img width="1800" height="auto" alt="image" src="https://github.com/user-attachments/assets/0e5f6a70-cc06-4565-b2e0-d66aaba16951" />
 
 
 - **Left and right arrows** (on screen, or the Left/Right keys on your keyboard) - move to the previous or next photo.
@@ -276,7 +276,7 @@ If face tags are turned on, you will also see the person's name marked on the ph
 
 ### Sorting Photos
 
-<img width="300" alt="image" src="https://github.com/user-attachments/assets/754a755b-c106-491f-860a-a1c59960ef7e" />
+<img width="300" height="auto" alt="image" src="https://github.com/user-attachments/assets/754a755b-c106-491f-860a-a1c59960ef7e" />
 
 Use the **Sort** dropdown at the top-right of the photo area to reorder a person's photos. The choices are grouped:
 
@@ -298,7 +298,7 @@ _**A filter only affects the person you are currently viewing.**_
 
 ### Grouping Photos
 
-<img width="2504" height="1437" alt="image" src="https://github.com/user-attachments/assets/3599edab-e8e7-4a54-9b27-dc9740f22d28" />
+<img width="1800" height="auto" alt="image" src="https://github.com/user-attachments/assets/3599edab-e8e7-4a54-9b27-dc9740f22d28" />
 
 
 Click the **Group** button to split the grid into labelled sections. Pick one of:
@@ -348,14 +348,14 @@ Exporting saves copies of your photos into tidy folders - one folder per person 
 3. Click **Export Selected** to save the ticked people, or scroll down and click **Export All Named People** to save everyone who has a real name.
 4. Choose where to save them.
 
-<img width="2167" height="1420" alt="image" src="https://github.com/user-attachments/assets/101fbf60-b9d1-49e1-81ab-333a8e395e0b" />
+<img width="1800" height="auto" alt="image" src="https://github.com/user-attachments/assets/101fbf60-b9d1-49e1-81ab-333a8e395e0b" />
 
 
 You can also export several people at once straight from the People list using [multi-select](#selecting-several-people-at-once).
 
 The export list follows your visibility settings: hidden or unnamed people do not appear, and a person's hidden photos are only included when "Show hidden photos" is on.
 
-<img width="1555" height="630" alt="image" src="https://github.com/user-attachments/assets/dce63c44-4a39-4e7d-9ca4-401e33b37372" />
+<img width="1555" height="auto" alt="image" src="https://github.com/user-attachments/assets/dce63c44-4a39-4e7d-9ca4-401e33b37372" />
 
 While exporting, the progress bar at the bottom shows how far along it is, with a **Cancel** button. When it finishes, a summary appears with an **Open Folder** shortcut.
 
@@ -424,7 +424,7 @@ Click the **Settings** button at the bottom-left to open Settings. The list on t
 **Theme**
 - Choose **Dark theme** or **Light theme** for the whole app.
 
-<img width="2099" height="1349" alt="image" src="https://github.com/user-attachments/assets/d4c6ef3d-9d94-4b2d-ad75-7b66859114fd" />
+<img width="1800" height="auto" alt="image" src="https://github.com/user-attachments/assets/d4c6ef3d-9d94-4b2d-ad75-7b66859114fd" />
 
 
 **Accent color**
@@ -433,7 +433,7 @@ Click the **Settings** button at the bottom-left to open Settings. The list on t
 **Increase contrast**
 - Adds stronger borders and higher-contrast colours, making areas that are otherwise separated only by a faint shade of grey easier to tell apart.
 
-<img width="2120" height="1368" alt="image" src="https://github.com/user-attachments/assets/81c07c88-9514-46c9-9c9e-465cd4d9e8ae" />
+<img width="1800" height="auto" alt="image" src="https://github.com/user-attachments/assets/81c07c88-9514-46c9-9c9e-465cd4d9e8ae" />
 
 
 **Bold fonts**
@@ -442,7 +442,7 @@ Click the **Settings** button at the bottom-left to open Settings. The list on t
 **Dyslexia-friendly font**
 - Switches the app to a typeface designed to be easier to read with dyslexia. Choose **Off**, **OpenDyslexic**, or **Atkinson Hyperlegible**.
 
-<img width="2068" height="1318" alt="image" src="https://github.com/user-attachments/assets/a6554f6d-e215-4329-95e7-ddcda750c19b" />
+<img width="1800" height="auto" alt="image" src="https://github.com/user-attachments/assets/a6554f6d-e215-4329-95e7-ddcda750c19b" />
 
 
 **Colour vision**
@@ -506,7 +506,7 @@ Below About is the **Log**. The log lists what the app has done (scanning, error
 - Choose **Normal** or **Debug** detail from the dropdown. Use Debug only when you are chasing a problem.
 - Click **Save Log** to save it as a text file, which is helpful when reporting a bug.
 
-<img width="2071" height="1347" alt="image" src="https://github.com/user-attachments/assets/edaf0e88-0dbb-4e1e-b0bf-b0cde8f990c8" />
+<img width="1800" height="auto" alt="image" src="https://github.com/user-attachments/assets/edaf0e88-0dbb-4e1e-b0bf-b0cde8f990c8" />
 
 
 ## Sharing Names with Other Photo Apps (XMP)
