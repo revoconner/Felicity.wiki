@@ -6,6 +6,8 @@ This document is updated with each release.
 
 Current relevant version - `0.8.0 Beta` to be released on `17 June 2026`
 
+Starting version 0.8.0 - Felicity is free to use for both personal and commercial use. 
+
 ## Table of content
 - [What Is This App?](#what-is-this-app)
 - [New Features in 0.8.0 Beta](#new-features-in-080-beta)
