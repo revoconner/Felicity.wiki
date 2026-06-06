@@ -321,10 +321,26 @@ To see hidden photos again, turn on **Show hidden photos** in General Settings. 
 
 ### Removing or Moving a Photo (Remove/Transfer Tag)
 
-Sometimes the app puts a photo with the wrong person, or you want to move it. Right-click the photo (or use its three-dot menu) and click **Remove/Transfer Tag**. A small window opens with:
+Sometimes the app puts a photo with the wrong person, or you simply want to move it to someone else. You can fix this by hand, one photo at a time.
 
-- **Remove from this person** - takes the photo out of this person's group. It moves to "Unmatched Faces" rather than being deleted.
-- **Transfer to [Name]** - moves the photo into another person's group. Only people you have already named appear in this list.
+1. **Right-click the thumbnail** in the grid (or click its three-dot menu).
+2. Click **Remove/Transfer Tag**.
+3. A window titled **"Transfer Face To..."** opens.
+
+<!-- screenshot: the "Transfer Face To..." dialog -->
+
+The window lists **every person you have named** - whether they are currently hidden or not. (Unnamed people such as "Person 1" and the "Unmatched Faces" group never appear here, since you can only move a photo to a real, named person.) If the list is long, scroll down to find the right person.
+
+Your two choices are:
+
+- **Remove from this person** (the red option at the top) - takes the photo out of this person's group. It is not deleted; it is sent back to **Unmatched Faces**. Use this when a photo was matched to the wrong person and there is no one to move it to.
+- **Transfer to [Name]** - moves the photo into that person's group instead. Click the name you want.
+
+Click **Cancel** to close the window without changing anything.
+
+If this person appears in the same photo more than once (or you picked several photos), the options show a count, such as "Transfer to Anagha (3 photos)", and the action applies to all of them at once - but only for this person. Other people in the same photo are left alone.
+
+**This makes future results better.** These manual corrections are remembered. The next time the app recalibrates (for example after you change the threshold or add new photos), it treats your choices as a strong hint about who is who, so its automatic grouping becomes more accurate over time. In short, every time you fix a photo by hand, you are also teaching the app.
 
 ### About Duplicate Photos
 
